@@ -6,11 +6,11 @@ A React-based Tax Loss Harvesting dashboard that allows users to simulate sellin
 
 Add your deployed Vercel link here:
 
-https://your-vercel-link.vercel.app
+https://koinx-tax-loss-harvesting-tau.vercel.app/
 
 ## GitHub Repository
 
-https://github.com/YOUR_USERNAME/koinx-tax-loss-harvesting
+https://github.com/Dakshayinigond/koinx-tax-loss-harvesting
 
 ---
 
